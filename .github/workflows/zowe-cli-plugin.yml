@@ -97,7 +97,7 @@ jobs:
     - name: Build Source
       run: npm run build
 
-    - uses: octorelease/octorelease@e4c509e08c4dfca0186571e937c605284a50de06 # v1
+    - uses: octorelease/octorelease@66d058b34b5148fba14601b9f425d035ebc9c59f # v1
       env:
         GIT_COMMITTER_NAME: zowe-robot
         GIT_COMMITTER_EMAIL: zowe.robot@gmail.com
