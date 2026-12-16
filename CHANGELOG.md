@@ -4,7 +4,7 @@ All notable changes to the Sample Plug-in for Zowe CLI will be documented in thi
 
 ## Recent Changes
 
-- BugFix: Updated dependencies for technical currency.
+- BugFix: Updated dependencies for technical currency. [#210](https://github.com/zowe/zowe-cli-sample-plugin/pull/210)
 
 ## `4.1.0`
 
