@@ -100,6 +100,12 @@ For this command, we list contents of the specified directory.",
           "type": "existingLocalFile",
         },
         {
+          "description": "The account name for PKCS 12 certificate stored in credential manager",
+          "group": "Zosmf Connection Options",
+          "name": "cert-account",
+          "type": "string",
+        },
+        {
           "aliases": [
             "cto",
           ],
