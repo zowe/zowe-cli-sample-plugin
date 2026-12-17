@@ -2,6 +2,10 @@
 
 All notable changes to the Sample Plug-in for Zowe CLI will be documented in this file.
 
+## Recent Changes
+
+- BugFix: Updated dependencies for technical currency. [#210](https://github.com/zowe/zowe-cli-sample-plugin/pull/210)
+
 ## `4.1.0`
 
 - Enhancement: Created the `send scrt` command as a tool that tests sending SCRT properties to an arbitrary REST service. [#147](https://github.com/zowe/zowe-cli-sample-plugin/pull/147)

@@ -97,6 +97,12 @@ exports[`Check Status definition should match the snapshot 1`] = `
         "type": "existingLocalFile",
       },
       {
+        "description": "The account name for PKCS 12 certificate stored in credential manager",
+        "group": "Zosmf Connection Options",
+        "name": "cert-account",
+        "type": "string",
+      },
+      {
         "aliases": [
           "cto",
         ],
